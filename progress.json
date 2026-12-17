@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-17T00:25:59.693Z",
+  "items": {
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-12-17T00:25:55.027Z",
+      "last_pushed_at": "2026-12-17T00:25:55.027Z",
+      "language": "python",
+      "lines": 8
+    }
+  }
+}
